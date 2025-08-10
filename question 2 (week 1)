@@ -1,0 +1,24 @@
+import java.time.LocalDate;
+import java.time.LocalTime;
+import java.time.LocalDateTime;
+import java.time.format.DateTimeFormatter;
+
+public class Session2 {
+    public static void main(String[] args) {
+        String str = "Hello Java";
+        System.out.println(str.toUpperCase());
+        System.out.println(str.substring(6));
+        System.out.println(str.contains("Java"));
+
+        LocalDate date = LocalDate.now();
+        LocalTime time = LocalTime.now();
+        LocalDateTime dateTime = LocalDateTime.now();
+
+        DateTimeFormatter formatter = DateTimeFormatter.ofPattern("dd-MM-yyyy HH:mm:ss");
+        String formattedDateTime = dateTime.format(formatter);
+
+        System.out.println("Date: " + date);
+        System.out.println("Time: " + time);
+        System.out.println("Formatted DateTime: " + formattedDateTime);
+    }
+}
